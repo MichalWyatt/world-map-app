@@ -4,9 +4,11 @@ import { Observable } from 'rxjs';
 
 @Injectable({ providedIn: 'root' })
 export class WorldBankService {
-    constructor(private http: HttpClient) { }
+  constructor(private http: HttpClient) {}
 
-    getCountryInfo(code: string): Observable<any> {
-        return this.http.get(`https://api.worldbank.org/V2/country/${code}?format=json`);
-    }
+  getCountryInfo(code: string): Observable<any> {
+    return this.http.get(
+      `https://api.worldbank.org/v2/country/${encodeURIComponent(code)}?format=json`,
+    );
+  }
 }
