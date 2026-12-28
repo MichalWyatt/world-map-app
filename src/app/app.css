@@ -1,0 +1,16 @@
+.main-container {
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    max-width: 1700px;
+    margin: 0 auto;
+}
+
+.map-column {
+    flex: 2;
+}
+
+.info-column {
+    flex: 1;
+    min-width: 320px;
+}
